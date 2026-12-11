@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Rounded square app emblem backdrop -->
+    <path android:pathData="M24,4 L84,4 A20,20 0 0,1 104,24 L104,84 A20,20 0 0,1 84,104 L24,104 A20,20 0 0,1 4,84 L4,24 A20,20 0 0,1 24,4 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="104"
+                android:endY="104"
+                android:startX="4"
+                android:startY="4"
+                android:type="linear">
+                <item
+                    android:color="#FF073B61"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF0B5D8E"
+                    android:offset="0.55" />
+                <item
+                    android:color="#FF1589A8"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft atmospheric glow behind sun -->
+    <path
+        android:fillAlpha="0.18"
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M73,31m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0" />
+
+    <!-- Golden sun -->
+    <path
+        android:fillColor="#FFFCD34D"
+        android:pathData="M73,31m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+
+    <!-- Secondary mountain peak -->
+    <path
+        android:fillColor="#FFBAE6FD"
+        android:pathData="M46,68 L65,42 L85,68 Z" />
+
+    <!-- Main alpine peak -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M20,68 L44,33 L68,68 Z" />
+
+    <!-- Depth shadow on main peak -->
+    <path
+        android:fillAlpha="0.22"
+        android:fillColor="#FF073B61"
+        android:pathData="M44,33 L68,68 L51,68 Z" />
+
+    <!-- Snow cap detail -->
+    <path
+        android:fillColor="#FFE0F2FE"
+        android:pathData="M44,33 L37.5,43 L41.5,41 L44.5,44 L48,41 L51,43 Z" />
+
+    <!-- Stylized coastal wave -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M18,72 C28,65 38,65 48,72 C58,79 68,79 78,72 C82,69 86,69 90,71 L90,78 C83,82 76,82 69,78 C59,73 49,73 39,78 C32,82 25,82 18,78 Z" />
+
+    <!-- Wave foam highlight -->
+    <path
+        android:fillAlpha="0.92"
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M26,82 C34,77.5 42,77.5 50,82 C58,86.5 66,86.5 74,82 C77,80.5 80,80.5 83,81.5 L83,85 C77,88 70,88 63,85 C56,82 49,82 42,85 C36,87.5 31,87.5 26,85 Z" />
+</vector>

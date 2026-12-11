@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.ActivityForeCast" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.ActivityForeCast.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_app_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.ActivityForeCast</item>
+    </style>
+</resources>

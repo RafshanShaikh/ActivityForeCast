@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Golden sun representing warm sightseeing and outdoor weather -->
+    <path
+        android:fillColor="#FFFCD34D"
+        android:pathData="M69,36m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+
+    <!-- Secondary alpine peak -->
+    <path
+        android:fillColor="#FFBAE6FD"
+        android:pathData="M48,66 L64,44 L80,66 Z" />
+
+    <!-- Primary alpine peak representing skiing and mountain terrain -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M26,66 L46,37 L66,66 Z" />
+
+    <!-- Shaded right slope for depth -->
+    <path
+        android:fillAlpha="0.24"
+        android:fillColor="#FF073B61"
+        android:pathData="M46,37 L66,66 L52,66 Z" />
+
+    <!-- Crisp snow cap accent on primary peak -->
+    <path
+        android:fillColor="#FFE0F2FE"
+        android:pathData="M46,37 L40.5,45 L44,43.5 L46.5,46 L49.5,43.5 L52,45 Z" />
+
+    <!-- Ocean wave crest representing surfing and coastal conditions -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M24,69 C32,63 40,63 48,69 C56,75 64,75 72,69 C76,66 80,66 84,68 L84,74 C78,77 72,77 66,74 C58,70 50,70 42,74 C36,77 30,77 24,74 Z" />
+
+    <!-- Subtle second wave highlight -->
+    <path
+        android:fillAlpha="0.92"
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M30,77 C37,73 44,73 51,77 C58,81 65,81 72,77 C75,75.5 77,75.5 79,76.5 L79,79.5 C74,82 68,82 62,79.5 C56,77 50,77 44,79.5 C39,81.5 34,81.5 30,79.5 Z" />
+</vector>
